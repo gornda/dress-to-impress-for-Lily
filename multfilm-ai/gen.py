@@ -57,3 +57,13 @@ def vid(prompt, first, out, model='google/veo-3.1-fast', duration=8, resolution=
 def balance():
     d = req('GET', BASE + '/key')['data']
     return d['usage'], d['limit_remaining']
+
+def tts(text, out, model, voice=None, speed=None, instructions=None, fmt='mp3'):
+    body = {'model': model, 'input': text, 'response_format': fmt}
+    if voice: body['voice'] = voice
+    if speed: body['speed'] = speed
+    if instructions: body['instructions'] = instructions
+    b = req('POST', BASE + '/audio/speech', body, raw=True, timeout=180)
+    open(out, 'wb').write(b)
+    log('tts', out, len(text))
+    return len(b)
