@@ -16,5 +16,5 @@
 - Сгенерированные файлы держать вне репозитория, в scratchpad.
 
 ## Что получилось (11.12.2026)
-Готовый мультфильм 2:33: видео Veo 3.1 Fast, кадры Nano Banana 3, голос Gemini 3.8 Flash TTS (Aoede), музыка Lyria 3 Pro. Ушло около 15 $.
+Готовый мультфильм 2:33: видео Veo 3.1 Fast, кадры Nano Banana 3, голос Gemini 3.8 Flash TTS (Aoede), музыка Lyria 3 Pro (финальная — вариант B по описанию пользователя). Ушло около 15 $.
 Скрипты запускаются из папки, где лежит `ai/` (img, vid, aud, fonts): `keyframes.py` → `videos.py` → `narrate.py <голос>` → `assemble.py <голос>`.
