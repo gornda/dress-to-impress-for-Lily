@@ -4,7 +4,7 @@
   "shot_seconds": 8,
   "style": "Magical 3D animated fairy-tale film look, soft warm cinematic lighting, pastel pink, sky-blue and gold palette, gentle glitter sparkles in the air, rounded friendly shapes, rich detail, family-friendly, 16:9",
   "characters": {
-    "lily": "Princess Lily, a girl of about seven with long curly auburn hair worn half-up, warm brown eyes, a delicate silver tiara with small blue gems, a light-blue ball gown with puffy short sleeves, lilac embroidered flowers, tiny sparkles and a jewelled belt",
+    "lily": "Princess Lily, a girl of about seven with long curly chestnut-brown hair worn half-up, warm hazel eyes, a delicate silver tiara with small blue gems, a light-blue ball gown with puffy short sleeves, lilac embroidered flowers, tiny sparkles and a jewelled belt",
     "pugovka": "Pugovka, a fluffy white kitten with big blue eyes, a tiny gold crown and a turquoise heart collar",
     "iskorka": "Iskorka, a friendly baby dragon with sky-blue scales, small golden horns, pink translucent wings and big dark shiny eyes",
     "little_star": "a small glowing yellow star with a cute face, big blue eyes and a sparkling golden trail",
@@ -22,7 +22,7 @@
       "id": 2,
       "image": "Lily on a castle balcony among pink roses, smiling, with Pugovka the kitten beside her",
       "motion": "Lily turns toward the camera and smiles, a soft breeze moves her curls, the kitten purrs",
-      "voice": "У неё были рыжие кудряшки, добрые глаза и самое красивое голубое платье."
+      "voice": "У неё были каштановые кудряшки, ореховые глаза и самое красивое голубое платье."
     },
     {
       "id": 3,
