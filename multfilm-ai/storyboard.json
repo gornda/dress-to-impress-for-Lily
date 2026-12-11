@@ -1,0 +1,34 @@
+{
+  "title": "Принцесса Лили и Звёздный бал",
+  "budget": "€30 (лимит ключа OpenRouter ≈ 33 $)",
+  "shot_seconds": 8,
+  "style": "Magical 3D animated fairy-tale film look, soft warm cinematic lighting, pastel pink, sky-blue and gold palette, gentle glitter sparkles in the air, rounded friendly shapes, rich detail, family-friendly, 16:9",
+  "characters": {
+    "lily": "Princess Lily, a girl of about seven with long curly auburn hair worn half-up, warm brown eyes, a delicate silver tiara with small blue gems, a light-blue ball gown with puffy short sleeves, lilac embroidered flowers, tiny sparkles and a jewelled belt",
+    "pugovka": "Pugovka, a fluffy white kitten with big blue eyes, a tiny gold crown and a turquoise heart collar",
+    "iskorka": "Iskorka, a friendly baby dragon with sky-blue scales, small golden horns, pink translucent wings and big dark shiny eyes",
+    "little_star": "a small glowing yellow star with a cute face, big blue eyes and a sparkling golden trail",
+    "moon_queen": "the Moon Queen, a gentle glowing full moon with a kind smiling face and a small golden crown"
+  },
+  "reference": "Картинка с Лили, кошечкой, дракончиком и звёздочкой, которую прислал пользователь. В репозиторий не кладём: её нужно приложить в новой сессии.",
+  "shots": [
+    {"id": 1, "image": "Establishing shot: a fairy-tale castle with blue roofs in a kingdom of giant colourful flowers at sunrise; the flowers have tiny happy faces and sing, little musical notes float in the air", "motion": "slow camera push-in toward the castle, flowers sway and sing, sparkles drift", "voice": "В одном цветочном королевстве, где цветы умеют петь, жила-была принцесса Лили."},
+    {"id": 2, "image": "Lily on a castle balcony among pink roses, smiling, with Pugovka the kitten beside her", "motion": "Lily turns toward the camera and smiles, a soft breeze moves her curls, the kitten purrs", "voice": "У неё были рыжие кудряшки, добрые глаза и самое красивое голубое платье."},
+    {"id": 3, "image": "Iskorka the baby dragon lands on the balcony railing next to Lily and Pugovka", "motion": "the dragon flutters down and lands, the kitten playfully paws at its tail, Lily laughs", "voice": "А ещё у Лили были лучшие друзья: кошечка Пуговка и маленький дракончик Искорка."},
+    {"id": 4, "image": "a white envelope with a silver star seal and tiny wings flies toward Lily on the balcony", "motion": "the winged envelope flutters in and Lily catches it in her hands", "voice": "Однажды утром прилетело письмо с серебряной печатью."},
+    {"id": 5, "image": "close-up of Lily holding an open invitation with glowing golden letters, her face lit with wonder", "motion": "the letters on the invitation shimmer, Lily's eyes widen with joy", "voice": "«Сегодня вечером Королева Луна приглашает тебя на Звёздный бал!»"},
+    {"id": 6, "image": "Lily twirls happily on the balcony while the kitten and the dragon jump with joy", "motion": "Lily spins, her gown flares out with sparkles, friends bounce happily", "voice": "«Ура! Мы идём на бал!» — обрадовалась Лили."},
+    {"id": 7, "image": "evening: Lily and her friends on the balcony look up at a deep-blue night sky with no stars at all", "motion": "the sky slowly darkens from sunset to night, Lily looks up, puzzled and worried", "voice": "Но вечером на небе не зажглась ни одна звёздочка."},
+    {"id": 8, "image": "close-up of Lily looking determined, the kitten and the dragon beside her, castle lights behind", "motion": "Lily nods bravely and clenches her small fist, friends nod too", "voice": "«Без звёзд не будет бала. Нужно их найти!»"},
+    {"id": 9, "image": "Lily, Pugovka and Iskorka walk along a path into a magical dark-blue forest; the dragon glows with a warm little light", "motion": "tracking shot as they walk forward, the dragon's warm glow lights the path, fireflies drift", "voice": "Друзья отправились в тёмный лес. Искорка освещал дорогу волшебным огоньком."},
+    {"id": 10, "image": "an old oak tree at night with several dim grey stars with sad faces stuck in its branches, tiny tears falling", "motion": "the dim stars sway gently and sniffle, tears drip, the friends approach from the side", "voice": "На ветках старого дуба они нашли звёздочек. Звёздочки были тусклые и плакали."},
+    {"id": 11, "image": "close-up of the smallest dim grey star with big sad eyes", "motion": "the little star sniffles and speaks sadly", "voice": "«Мы упали с неба и забыли, как светить», — всхлипнула самая маленькая звёздочка."},
+    {"id": 12, "image": "Lily kneels and gently holds the little star in her cupped hands, smiling kindly", "motion": "Lily whispers to the star and smiles, the star looks up at her with hope", "voice": "«Не плачьте! Вы самые красивые на свете. Я вам помогу»."},
+    {"id": 13, "image": "Lily dances in a forest clearing, magical sparkles stream from her gown toward the stars in the oak", "motion": "Lily twirls gracefully, glittering light spirals from her dress up into the tree", "voice": "Лили закружилась в танце, и её платье засияло волшебным светом."},
+    {"id": 14, "image": "the stars in the oak branches glow bright golden one by one and smile happily", "motion": "each star lights up in turn and smiles, the whole tree fills with warm golden light", "voice": "Звёздочки заулыбались и снова загорелись!"},
+    {"id": 15, "image": "golden stars fly up from the tree into the night sky and form a glowing staircase toward the clouds", "motion": "the stars rise in a swirl and line up into a sparkling staircase", "voice": "Они взлетели в небо и выстроились в сверкающую лестницу."},
+    {"id": 16, "image": "Lily, the kitten and the dragon climb a staircase of glowing stars toward a palace of clouds where the Moon Queen smiles", "motion": "the friends climb step by step, each star-step lights up under their feet", "voice": "Друзья поднялись прямо к Королеве Луне."},
+    {"id": 17, "image": "a starry ball on the clouds: Lily dances with Pugovka and Iskorka while smiling stars swirl around and the Moon Queen watches", "motion": "joyful dancing, stars circle around them, sparkles everywhere", "voice": "«Спасибо, принцесса Лили! Ты вернула небу свет!» И начался Звёздный бал!"},
+    {"id": 18, "image": "night sky full of stars over the castle, the little star winks, Lily waves goodbye with her friends", "motion": "the little star winks, Lily waves at the camera, slow pull-back", "voice": "Ведь самое волшебное в принцессе — её доброе сердце. Конец."}
+  ]
+}
