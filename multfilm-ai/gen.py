@@ -34,8 +34,10 @@ def img(prompt, refs, out, aspect='16:9', res='1K', model='google/gemini-nano-ba
     log('img', out, cost)
     return cost
 
-def vid(prompt, first, out, model='google/veo-3.1-fast', duration=8, resolution='720p', audio=False, aspect='16:9', last=None):
+def vid(prompt, first, out, model='google/veo-3.1-fast', duration=8, resolution='720p', audio=False, aspect='16:9', last=None, neg=None, extra=None):
     body = {'model': model, 'prompt': prompt, 'duration': duration, 'resolution': resolution, 'aspect_ratio': aspect, 'generate_audio': audio}
+    if neg: body['provider'] = {'options': {k: {'parameters': {'negativePrompt': neg}} for k in ('google-vertex', 'google-ai-studio')}}
+    if extra: body.update(extra)
     fr = []
     if first: fr.append({'type': 'image_url', 'image_url': {'url': durl(first)}, 'frame_type': 'first_frame'})
     if last: fr.append({'type': 'image_url', 'image_url': {'url': durl(last)}, 'frame_type': 'last_frame'})
@@ -67,3 +69,23 @@ def tts(text, out, model, voice=None, speed=None, instructions=None, fmt='mp3'):
     open(out, 'wb').write(b)
     log('tts', out, len(text))
     return len(b)
+
+def music(prompt, out, model='google/lyria-3-pro-preview', seed=None):
+    body = {'model': model, 'modalities': ['text', 'audio'], 'stream': True, 'audio': {'format': 'mp3'},
+            'messages': [{'role': 'user', 'content': prompt}]}
+    if seed is not None: body['seed'] = seed
+    r = urllib.request.Request(BASE + '/chat/completions', data=json.dumps(body).encode(), method='POST', headers={'Content-Type': 'application/json'})
+    chunks = []; usage = None
+    with urllib.request.urlopen(r, context=CTX, timeout=400) as f:
+        for line in f:
+            line = line.decode().strip()
+            if not line.startswith('data:'): continue
+            d = line[5:].strip()
+            if d == '[DONE]': break
+            j = json.loads(d)
+            if j.get('usage'): usage = j['usage']
+            for c in j.get('choices', []):
+                a = c.get('delta', {}).get('audio')
+                if a and a.get('data'): chunks.append(a['data'])
+    open(out, 'wb').write(base64.b64decode(''.join(chunks)))
+    log('music', out, (usage or {}).get('cost'))
