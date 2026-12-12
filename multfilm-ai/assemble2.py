@@ -33,8 +33,10 @@ def prep(i):
     out = f'ai/vid2/p{i:02d}.mp4'
     run(['ffmpeg', '-v', 'error', '-y', '-i', src(i), '-vf', vf, '-an', '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', out])
     return i
-if os.environ.get('SKIP_PREP') != '1':
-    with cf.ThreadPoolExecutor(4) as ex: list(ex.map(prep, range(1, 19)))
+PREP = [int(x) for x in os.environ['PREP'].split(',')] if os.environ.get('PREP') else list(range(1, 19))
+with cf.ThreadPoolExecutor(4) as ex: list(ex.map(prep, [i for i in PREP if 1 <= i <= 18]))
+for i in range(1, 19):  # use the real clip lengths for the timeline
+    L[i] = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f'ai/vid2/p{i:02d}.mp4'], capture_output=True, text=True).stdout)
 # timeline
 T = {1: 0.0}; acc = L[1]
 for i in range(2, 19):
@@ -50,11 +52,12 @@ for i in range(1, 19):
 print('total', round(total, 2))
 inp, fc = [], []
 for i in range(1, 19): inp += ['-i', f'ai/vid2/p{i:02d}.mp4']
-prev = '0:v'; cur = L[1]
+for i in range(1, 19): fc.append(f'[{i-1}:v]settb=AVTB,setpts=PTS-STARTPTS[s{i}]')
+prev = 's1'; cur = L[1]
 for i in range(2, 19):
     d = TR[i - 1]; o = f'v{i}'
-    if d > 0: fc.append(f'[{prev}][{i-1}:v]xfade=transition=fade:duration={d}:offset={cur - d:.3f}[{o}]'); cur = cur - d + L[i]
-    else: fc.append(f'[{prev}][{i-1}:v]concat=n=2:v=1:a=0[{o}]'); cur += L[i]
+    if d > 0: fc.append(f'[{prev}][s{i}]xfade=transition=fade:duration={d}:offset={cur - d:.3f}[{o}]'); cur = cur - d + L[i]
+    else: fc.append(f'[{prev}][s{i}]concat=n=2:v=1:a=0,settb=AVTB[{o}]'); cur += L[i]
     prev = o
 for i in range(1, 19): inp += ['-i', f'ai/aud/gemini_{i:02d}.wav']
 inp += ['-i', MUS]
