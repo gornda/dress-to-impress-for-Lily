@@ -7,7 +7,7 @@ M = {
  3: "The dragon hovers with gentle wing beats, the kitten playfully paws the air, Lily smiles at her friends. Then a small white envelope with little wings appears in the sky and flutters toward the balcony",
  4: "The winged envelope flutters down, Lily catches it in both hands and unfolds it into an invitation card, the dragon lands on the balustrade beside her, the camera slowly moves closer",
  5: "The golden letters on the invitation shimmer, Lily's eyes widen with joy. Then she puts the card away, steps back from the balustrade and begins to twirl in her gown, the camera gently pulls back",
- 6: "Lily twirls slowly and gracefully, her gown flares out with sparkles, the kitten and the dragon hop happily around her",
+ 6: "Lily twirls slowly and gracefully in place, her gown flares out with sparkles; the kitten stays on the left and hops happily, the dragon flutters on the right",
  7: "The sky slowly darkens from sunset to a smooth deep navy-blue night sky gradient; the sky stays completely empty, absolutely no stars appear. Lily slowly lifts her gaze to the empty sky with a quiet, slightly worried expression, her lips softly pressed together the whole time; the kitten and the dragon look up too",
  8: "Lily nods bravely and clenches her small fist, the kitten and the dragon nod too",
  9: "Tracking shot as the friends walk forward along the forest path, the dragon's warm glow lights the way, fireflies drift",
@@ -18,17 +18,18 @@ M = {
  14: "Each star lights up in turn and smiles, the whole tree fills with warm golden light. Then the stars rise from the branches in a sparkling swirl up into the night sky",
  15: "The golden stars line up into a sparkling staircase leading up into the sky, glittering light flows along the steps, the friends watch in wonder",
  16: "The friends climb the star steps one by one, each star step lights up under their feet, the Moon Queen smiles and welcomes them",
- 17: "Joyful dance: Lily twirls with her friends, little stars circle around them, sparkles everywhere, the Moon Queen smiles",
+ 17: "Joyful dance: Lily dances gracefully in place, the kitten and the dragon hop happily beside her, little stars circle around them, sparkles everywhere, the Moon Queen smiles. Exactly ONE white kitten and exactly ONE blue dragon for the whole shot: the characters never duplicate, no new animals or characters appear",
  18: "The little star winks, Lily waves at the camera, slow camera pull-back",
 }
 CHAIN = {2: 3, 3: 4, 4: 5, 5: 6, 12: 13, 13: 14}
-SUF = (' Off-screen narration only: nobody in this shot speaks. Every character keeps the mouth gently closed in a soft smile, '
+SUF = (' Exactly one of each character as in the first frame (only ONE kitten, only ONE dragon); characters never duplicate and no new characters appear.'
+       ' Off-screen narration only: nobody in this shot speaks. Every character keeps the mouth gently closed in a soft smile, '
        'no talking, no lip movement. Lily\'s hair is calm and heavy: her curls hang naturally and only sway very slightly when she moves, '
        'no wind, no bouncing or wobbling hair. Smooth, slow, natural motion, 3D animated fairy-tale film style. '
        'Keep every character\'s appearance exactly as in the first frame (faces, hair, tiara, gown, kitten, dragon). '
        'Anatomically correct hands. No text, no captions.')
 NEG = ('talking, speaking, lip sync, moving lips, mouth opening and closing, chattering, wind blowing hair, bouncing curls, '
-       'wobbling hair, floating hair, morphing faces, deformed hands, extra fingers, text, captions, subtitles')
+       'wobbling hair, floating hair, duplicate characters, two kittens, second kitten, extra animals, morphing faces, deformed hands, extra fingers, text, captions, subtitles')
 def jpg(i):
     jp = f'ai/img/shot{i:02d}_v.jpg'
     Image.open(f'ai/img/shot{i:02d}.png').convert('RGB').resize((1920, 1080)).save(jp, quality=92)
